@@ -1031,6 +1031,7 @@ Subtotal: 417
 - 138E1: Kolya
 - 138E3: march, after 138E4
 - 138E4: march, after 13899
+- 138E8: march, after 138E3 and E9
 - 138E9: Kolya
 - 138EC: EB + ankh
 - 138EE: greatly modified Kolya (was really messy)
@@ -1290,7 +1291,7 @@ Subtotal: 417
 - 143C4: after C3
 - 143D3: after D2
 
-Subtotal: 609
+Subtotal: 610
 
 # Found for myself in JSesh
 - 135D3 = A14E + union
@@ -1298,4 +1299,4 @@ Subtotal: 609
 
 Subtotal: 2
 
-Total: 1496
+Total: 1497
