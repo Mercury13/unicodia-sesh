@@ -1029,6 +1029,8 @@ Subtotal: 417
 - 138DF: Kolya’s bad, was forced to do for myself
 - 138E0: everything’s pixel-perfect to DF
 - 138E1: Kolya
+- 138E3: march, after 138E4
+- 138E4: march, after 13899
 - 138E9: Kolya
 - 138EC: EB + ankh
 - 138EE: greatly modified Kolya (was really messy)
@@ -1288,7 +1290,7 @@ Subtotal: 417
 - 143C4: after C3
 - 143D3: after D2
 
-Subtotal: 607
+Subtotal: 609
 
 # Found for myself in JSesh
 - 135D3 = A14E + union
@@ -1296,4 +1298,4 @@ Subtotal: 607
 
 Subtotal: 2
 
-Total: 1494
+Total: 1496
