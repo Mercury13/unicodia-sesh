@@ -368,6 +368,7 @@ GLYPH_SIZES = {
     0x137F1: MEDWIDE, 0x137F2: MEDWIDE, # millions
     0x137F6: MEDWIDE, # millions
     0x137F8: MEDWIDE, 0x137F9: MEDWIDE, # millions
+    0x13801: MEDWIDE, # millions
     0x13856: WIDE,
     0x13872: WIDE,
     0x138BE: WIDE,

@@ -955,6 +955,9 @@ Subtotal: 417
 - 137FC: march, 137F6 + 137F7
 - 137FD: march, 13469 + 137F6
 - 137FE: march, 137FC + own collar
+- 13801: march, after 13802
+- 13802: march, after 13800
+- 13803: march, after 13802
 - 13807: after some C79ex + line
 - 13808: Kolya
 - 13809: Kolya, fixed
@@ -1285,7 +1288,7 @@ Subtotal: 417
 - 143C4: after C3
 - 143D3: after D2
 
-Subtotal: 604
+Subtotal: 607
 
 # Found for myself in JSesh
 - 135D3 = A14E + union
@@ -1293,4 +1296,4 @@ Subtotal: 604
 
 Subtotal: 2
 
-Total: 1491
+Total: 1494
