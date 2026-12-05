@@ -1047,7 +1047,7 @@ Subtotal: 417
 - 1390E: Kolya
 - 1390F: march, after 0D
 - 13912: Werning + knees from 13911
-- 13914: Kolya’s work
+- 13914: 13913 + 138ED
 - 13922: Kolya’s work
 - 13925: after nearby (23?)
 - 13928: Kolya’s work
