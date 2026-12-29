@@ -374,6 +374,7 @@ GLYPH_SIZES = {
     0x138BE: WIDE,
     0x13923: WIDE, 0x13924: WIDE,
     0x1392A: EVERYBIT,  # woman holding sky
+    0x1392B: EVERYBIT, 0x1392C: EVERYBIT,  # conversation
     # D: parts of human
     0x1392D: MEDIUM, 0x1392E: SMALL, 0x1392F: SMALL,  # heads
     0x13937: MEDIUM,  0x13938: MEDIUM,  # simple head/arms, want the same way as 3C
